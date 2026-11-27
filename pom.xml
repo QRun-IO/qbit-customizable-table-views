@@ -64,7 +64,7 @@
    </scm>
 
    <properties>
-      <revision>0.6.0-SNAPSHOT</revision>
+      <revision>0.7.0-SNAPSHOT</revision>
       <qqq.version>4.1.0-RC.40</qqq.version>
    </properties>
 
