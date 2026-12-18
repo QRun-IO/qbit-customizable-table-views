@@ -1,4 +1,9 @@
 /*
+ * Copyright (c) 2021-2025 Kingsrook, LLC
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/*
  * QQQ - Low-code Application Framework for Engineers.
  * Copyright (C) 2021-2025.  Kingsrook, LLC
  * 651 N Broad St Ste 205 # 6917 | Middletown DE 19709 | United States
@@ -949,6 +954,9 @@ class CustomizableTableViewsTablePersonalizerTest extends BaseTest
 
 
 
+      /************************************************************************
+       ** Keep the value shared by the chained assertions.
+       ***********************************************************************/
       private Asserter(E e)
       {
          this.e = e;
@@ -956,6 +964,9 @@ class CustomizableTableViewsTablePersonalizerTest extends BaseTest
 
 
 
+      /************************************************************************
+       ** Start an assertion chain for the given value.
+       ***********************************************************************/
       public static <X> Asserter<X> of(X e)
       {
          return (new Asserter<X>(e));
@@ -963,6 +974,9 @@ class CustomizableTableViewsTablePersonalizerTest extends BaseTest
 
 
 
+      /************************************************************************
+       ** Apply the assertion and keep the same value for the next check.
+       ***********************************************************************/
       public Asserter<E> doAssert(Consumer<E> assertion)
       {
          assertion.accept(e);

@@ -1,4 +1,9 @@
 /*
+ * Copyright (c) 2021-2026 Kingsrook, LLC
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/*
  * QQQ - Low-code Application Framework for Engineers.
  * Copyright (C) 2021-2026.  Kingsrook, LLC
  * 651 N Broad St Ste 205 # 6917 | Middletown DE 19709 | United States
@@ -33,6 +38,9 @@ public class CustomizableTableViewsFieldMetaData extends QSupplementalFieldMetaD
 
    private Rule rule;
 
+   /***************************************************************************
+    ** Control whether personalization may remove the field.
+    **************************************************************************/
    public enum Rule
    {
       ALWAYS_KEEP_FIELD

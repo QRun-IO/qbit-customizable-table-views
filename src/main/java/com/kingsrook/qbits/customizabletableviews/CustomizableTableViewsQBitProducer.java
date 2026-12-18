@@ -1,4 +1,9 @@
 /*
+ * Copyright (c) 2021-2025 Kingsrook, LLC
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/*
  * QQQ - Low-code Application Framework for Engineers.
  * Copyright (C) 2021-2025.  Kingsrook, LLC
  * 651 N Broad St Ste 205 # 6917 | Middletown DE 19709 | United States
@@ -77,7 +82,7 @@ public class CustomizableTableViewsQBitProducer implements QBitMetaDataProducer<
          .withTable(TableViewField.TABLE_NAME)
          .withTable(TableViewWidget.TABLE_NAME)
          .withTable(TableViewRoleInt.TABLE_NAME)
-      );
+         );
    }
 
 
